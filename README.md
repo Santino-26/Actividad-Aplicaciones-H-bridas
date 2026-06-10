@@ -4,7 +4,7 @@
 Aplicaciones Híbridas | Diseño y Programación Web
 Prof. Jonathan Cruz
 
-## 👥 Integrantes
+##  Integrantes
 
 | Nombre |
 |--------|
@@ -17,7 +17,7 @@ Prof. Jonathan Cruz
 
 ## 📌 Descripción
 
-Aplicación web inspirada en Starbucks® desarrollada con React en el frontend y Express en el backend. Permite navegar por el menú de cafés, ver el detalle de cada producto, registrarse, iniciar sesión y guardar favoritos.
+Aplicación web inspirada en Stawrbucks® desarrollada con React en el frontend y Express en el backend. Permite navegar por el menú de cafés, ver el detalle de cada producto, registrarse, iniciar sesión y guardar favoritos.
 
 ---
 
@@ -134,3 +134,7 @@ npm run dev
 - ✅ Fetch POST al endpoint `/api/users/login` del backend
 - ✅ Mensajes de error y éxito según respuesta de la API
 - ✅ Detail con `useParams` para obtener el ID por ruta
+
+## mongoDB
+braianquiroz_db_user
+contra:tripleN

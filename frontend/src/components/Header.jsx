@@ -17,8 +17,8 @@ function Header({ cantidadFavoritos }) {
       {/* NAVEGACIÓN IZQUIERDA */}
       <nav className="barranav nav-izquierda d-none d-lg-flex" style={{ flex: '1', maxWidth: '45%' }}>
         <ul id="menu-desktop" className="d-flex align-items-center mb-0 list-unstyled gap-3 w-100">
-          <li><Link to="/#cafes" className="nav-link-custom text-decoration-none"><span className="fw-semibold text-dark small">Menú</span></Link></li>
-          <li><Link to="/#historia" className="nav-link-custom text-decoration-none"><span className="fw-semibold text-dark small">Conocé más</span></Link></li>
+          <li><a href="#cafes" className="nav-link-custom text-decoration-none"><span className="fw-semibold text-dark small">Menú</span></a></li>
+          <li><a href="#historia" className="nav-link-custom text-decoration-none"><span className="fw-semibold text-dark small">Conocé más</span></a></li>
           <li><Link to="/favoritos" className="nav-link-custom text-decoration-none"><span className="fw-semibold text-dark small">Favoritos</span></Link></li>
           <span className="text-muted opacity-50">|</span>
           {!isAuth ? (
@@ -83,8 +83,8 @@ function Header({ cantidadFavoritos }) {
         </div>
         <div className="offcanvas-body d-flex flex-column gap-4 px-4">
           <Link to="/" className="nav-link menu-item" data-bs-dismiss="offcanvas">Inicio</Link>
-          <Link to="/#cafes" className="nav-link menu-item" data-bs-dismiss="offcanvas">Explorá nuestro menú</Link>
-          <Link to="/#historia" className="nav-link menu-item" data-bs-dismiss="offcanvas">Conocé más</Link>
+          <a href="#cafes" className="nav-link menu-item" data-bs-dismiss="offcanvas">Explorá nuestro menú</a>
+          <a href="#historia" className="nav-link menu-item" data-bs-dismiss="offcanvas">Conocé más</a>
           <Link to="/favoritos" className="nav-link menu-item d-flex align-items-center justify-content-between" data-bs-dismiss="offcanvas">
             <span>Favoritos</span>
             {cantidadFavoritos > 0 && <span className="badge rounded-pill bg-danger">{cantidadFavoritos}</span>}

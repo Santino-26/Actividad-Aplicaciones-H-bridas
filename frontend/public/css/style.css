@@ -50,6 +50,16 @@ body {
   display: block;
 }
 
+#cafes,
+#historia {
+  scroll-margin-top: 6.5rem;
+}
+
+#cafes,
+#historia {
+  scroll-margin-top: 5rem;
+}
+
 /* BARRA DE NAVEGACION */
 
 .offcanvas-end {
